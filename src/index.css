@@ -1,0 +1,18 @@
+/* Tailwind CSS v4 - uses @import instead of @tailwind directives */
+@import "tailwindcss";
+
+/* Tailwind v4 theme customization (valid in Tailwind v4, ignore IDE warnings) */
+@theme {
+  --color-primary-50: #f5f3ff;
+  --color-primary-100: #ede9fe;
+  --color-primary-500: #8b5cf6;
+  --color-primary-600: #7c3aed;
+  --color-primary-700: #6d28d9;
+}
+
+/* Base styles */
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900 antialiased;
+  }
+}
